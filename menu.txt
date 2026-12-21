@@ -4,3 +4,4 @@ Menu 2026
 1. Kacchi: 500
 2. Biriyani : 200
 3. Murgi: 300
+4. Goru: 100
